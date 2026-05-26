@@ -1,0 +1,44 @@
+# ── R ─────────────────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ── Python / Jupyter ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.egg-info/
+
+# ── Raster and GIS data ───────────────────────────────────────────────────────
+*.asc
+*.tif
+*.tiff
+*.bil
+*.hdr
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+
+# ── Maxent outputs ────────────────────────────────────────────────────────────
+*.lambdas
+*.html
+maxent.log
+maxent.jar
+
+# ── Large data / model outputs ────────────────────────────────────────────────
+Candidate_Models/
+Final_Models/
+MOP_results/
+Calibration_results/
+Final_Models_evaluation/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
